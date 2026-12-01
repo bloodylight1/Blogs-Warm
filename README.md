@@ -2,7 +2,7 @@
 
 A React application built with Vite about blogs featured with bookmark and reading-time options.
 
-## Live Website
+# Live Website
 
 [Visit Live Website](https://blogs-warm.netlify.app)
 
